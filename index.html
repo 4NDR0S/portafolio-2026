@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta name="author" content="Anthony Vela">
+    <title>Anthony Vela | Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="/images/portafolio.ico">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4d5bff",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#0f1023",
+                        "card-dark": "#132E35",
+                        "card-hover": "#1A3A42",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .grid-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(77, 91, 255, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+
+        .glow-soft {
+            box-shadow: 0 0 20px rgba(77, 91, 255, 0.15);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+    <!-- Top Navigation -->
+    <nav
+        class="sticky top-0 z-50 border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+
+            <div class="hidden md:block text-xl font-bold tracking-tighter text-primary"> <a href="#">AV</a></div>
+
+            <div class="flex items-center gap-6">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#projects" data-en="Projects"
+                    data-es="Proyectos">Projects</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#experience"
+                    data-en="Experience" data-es="Experiencia">Experience</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#about" data-en="About"
+                    data-es="Sobre mí">About</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#contact" data-en="Contact"
+                    data-es="Contacto">Contact</a>
+
+                <!-- Language Toggle -->
+                <button id="langToggle"
+                    class="text-xs font-bold px-3 py-1 rounded-full border border-primary/30 hover:bg-primary/10 transition-all">
+                    ES
+                </button>
+
+                <!-- Download CV -->
+                <a href="cv/Anthony_Vela_CV.pdf" download data-en="Download CV" data-es="Descargar CV"
+                    class="hidden md:block bg-primary/10 hover:bg-primary/20 text-primary px-4 py-2 rounded-lg text-sm font-bold transition-all">
+                    Download CV
+                </a>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-20 pb-32 grid-bg">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-4xl opacity-20 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-primary/40 rounded-full blur-[100px]"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold mb-8">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                </span>
+                <p data-en="AVAILABLE FOR NEW OPPORTUNITIES" data-es="DISPONIBLE PARA NUEVAS OPORTUNIDADES">AVAILABLE
+                    FOR NEW OPPORTUNITIES</p>
+            </div>
+            <h1
+                class="text-6xl md:text-8xl font-black tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-slate-100 to-slate-400">
+                Anthony Vela
+            </h1>
+            <p class="text-xl md:text-2xl font-medium text-slate-400 mb-4">Frontend &amp; Full Stack Developer</p>
+            <p id="hero-description" class="max-w-xl text-lg text-slate-500 mb-10 leading-relaxed"
+                data-en="I design and build scalable web applications with real-world impact — combining strong backend architecture with modern, performance-driven frontend experiences."
+                data-es="Diseño y desarrollo aplicaciones web escalables con impacto real — combinando arquitectura backend sólida con experiencias frontend modernas y orientadas al rendimiento.">
+                I design and build scalable web applications with real-world impact — combining strong backend
+                architecture with modern, performance-driven frontend experiences.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg shadow-primary/20 flex items-center gap-2"
+                    href="#projects">
+                    <p data-en="View Projects" data-es="Ver Projectos">View Projects</p> <span
+                        class="material-symbols-outlined text-sm">arrow_downward</span>
+                </a>
+                <a class="bg-slate-800 hover:bg-slate-700 text-white px-8 py-4 rounded-xl font-bold transition-all flex items-center gap-2"
+                    href="#contact" data-en="Contact Me" data-es="Contactame">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="py-24 border-t border-primary/5" id="about">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative group">
+                <div
+                    class="absolute inset-0 bg-primary/20 rounded-2xl blur-2xl group-hover:bg-primary/30 transition-all">
+                </div>
+                <div class="relative aspect-square rounded-2xl overflow-hidden border border-primary/20 shadow-2xl">
+                    <img alt="Anthony Vela Portrait" class="w-full h-full object-cover"
+                        data-alt="Professional portrait of a young male developer" src="images/avp-caricatura.png" />
+                </div>
+            </div>
+            <div>
+                <h2 class="text-4xl font-bold mb-6 text-white" data-en="About Me" data-es="Sobre mí">About Me</h2>
+                <div id="about-content" class="space-y-4 text-slate-400 text-lg leading-relaxed">
+                    <p data-en="Final-year Software Development student with hands-on experience in production environments, supporting real business integrations and API workflows."
+                        data-es="Estudiante de último año de Desarrollo de Software con experiencia práctica en entornos de producción, brindando soporte a integraciones reales y flujos de APIs empresariales.">
+                        Final-year Software Development student (GPA 3.9) with hands-on experience in production
+                        environments, supporting real business integrations and API workflows.
+                    </p>
+
+                    <p data-en="I specialize in the MERN stack and have worked directly with system integrations, data validation, debugging processes, and performance optimization."
+                        data-es="Especializado en el stack MERN, con experiencia directa en integraciones de sistemas, validación de datos, resolución de incidencias técnicas y optimización de procesos.">
+                        I specialize in the MERN stack and have worked directly with system integrations, data
+                        validation, debugging processes, and performance optimization.
+                    </p>
+
+                    <p data-en="Passionate about frontend engineering and UI design, I focus on building clean, intuitive, and scalable applications that balance user experience with technical robustness."
+                        data-es="Apasionado por el frontend y el diseño de interfaces, enfocado en crear aplicaciones limpias, intuitivas y escalables que equilibran experiencia de usuario y solidez técnica.">
+                        Passionate about frontend engineering and UI design, I focus on building clean, intuitive, and
+                        scalable applications that balance user experience with technical robustness.
+                    </p>
+                </div>
+                <div class="mt-10 flex w-full justify-center md:justify-between">
+                    <div>
+                        <a href="cv/Anthony_Vela_CV.pdf" download
+                            class="glow-soft bg-primary text-white px-6 py-3 rounded-lg font-bold flex items-center gap-2 hover:scale-105 transition-transform w-[190px]">
+                            <span class="material-symbols-outlined">download</span>
+                            <p data-en="Download CV" data-es="Descargar CV ">Download Full CV</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 border-t border-primary/5" id="experience">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white" id="experience-title"
+                data-en="Professional Experience" data-es="Experiencia Profesional">Professional Experience
+            </h2>
+
+            <div class="space-y-12">
+
+                <!-- RootRivial -->
+                <div class="border-l-2 border-primary pl-8 relative">
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 bg-primary rounded-full"></div>
+                    <h3 class="text-xl font-bold text-white">
+                        RootRivial
+                    </h3>
+                    <p class="text-sm text-slate-500 mb-4" data-es="Practicante Frontend • 2026 - Presente"
+                        data-en="Frontend Intern • 2026 - Present">2026 – Present | Lima, Peru •</p>
+                    <p class="text-slate-400 leading-relaxed" id="rootrivial-desc"
+                        data-es="Desarrollo interfaces escalables en Odoo con HTML y Tailwind. Apoyo en integraciones backend con Python."
+                        data-en="Building scalable Odoo interfaces with HTML & Tailwind. Supporting backend integrations in Python.">
+
+                        Desarrollo y optimización de aplicaciones empresariales en Odoo...
+                    </p>
+                </div>
+
+                <!-- Pedidos Ya -->
+                <div class="border-l-2 border-primary pl-8 relative">
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 bg-primary rounded-full"></div>
+                    <h3 class="text-xl font-bold text-white">
+                        PedidosYa | Concentrix
+                    </h3>
+                    <p class="text-sm text-slate-500 mb-4" data-es="Soporte de Integraciones • 2024 - 2026"
+                        data-en="Integration Support • 2024 - 2026">2024 – 2026 | Lima, Peru</p>
+                    <p class="text-slate-400 leading-relaxed" id="pedidos-desc"
+                        data-es="Configuración de APIs, mapeo de productos y resolución de incidencias de pedidos y sincronización de datos en producción."
+                        data-en="Managed API configurations, product (SKU) mapping, and resolved order and data synchronization issues in live production environments.">
+
+                        Soporte técnico especializado en integraciones empresariales...
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Skills Section -->
+    <section class="py-24 bg-primary/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center text-white" data-en="Technical Stack"
+                data-es="Stack Tecnológico">Technical Arsenal</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Frontend -->
+                <div class="p-8 rounded-2xl border border-primary/10 bg-background-dark/50">
+                    <div class="text-primary mb-4"><span class="material-symbols-outlined text-4xl">html</span></div>
+                    <h3 class="text-xl font-bold mb-4 text-white">Frontend</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">React.js</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Next.js</span>
+                        <span class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Tailwind
+                            CSS</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">TypeScript</span>
+                    </div>
+                </div>
+                <!-- Backend -->
+                <div class="p-8 rounded-2xl border border-primary/10 bg-background-dark/50">
+                    <div class="text-primary mb-4"><span class="material-symbols-outlined text-4xl">api</span></div>
+                    <h3 class="text-xl font-bold mb-4 text-white">Backend &amp; APIs</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Node.js</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Express</span>
+                        <span class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">REST
+                            APIs</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Payload</span>
+                    </div>
+                </div>
+                <!-- Databases -->
+                <div class="p-8 rounded-2xl border border-primary/10 bg-background-dark/50">
+                    <div class="text-primary mb-4"><span class="material-symbols-outlined text-4xl">database</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white" data-en="Databases" data-es="Bases de Datos">Databases
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">MongoDB</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">PostgreSQL</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">MySQL</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Redis</span>
+                    </div>
+                </div>
+                <!-- Tools -->
+                <div class="p-8 rounded-2xl border border-primary/10 bg-background-dark/50">
+                    <div class="text-primary mb-4"><span class="material-symbols-outlined text-4xl">construction</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white" data-en="Tools" data-es="Herramientas">Tools</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Git/GitHub</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Docker</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Postman</span>
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">Figma</span>
+                        <span class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-slate-300">AWS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section class="py-24" id="projects">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-2 text-white" data-en="Featured Projects"
+                        data-es="Proyectos Recientes">Featured Projects</h2>
+                    <p class="text-slate-500" data-en="A selection of my recent works and experiments."
+                        data-es="Una selección de mis trabajos y experimentos recientes.">A selection of my recent works
+                        and experiments.</p>
+                </div>
+                <div class="hidden md:block">
+                    <a class="text-primary font-bold hover:underline flex items-center gap-1" href="#">
+                        <p data-en="View List" data-es="Ver Lista">View Archive</p> <span
+                            class="material-symbols-outlined text-sm">open_in_new</span>
+                    </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div
+                    class="bg-card-dark rounded-2xl overflow-hidden hover:bg-card-hover border border-white/5 transition-all group">
+                    <div class="aspect-video relative overflow-hidden">
+                        <img alt="Fintech Dashboard"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            data-alt="Modern financial dashboard with charts and analytics"
+                            src="images/CSE-Motors.png" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">Node.js</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">Express</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">PostgreSQL</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">EJS</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">Render</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">CSE Motors</h3>
+                        <p class="text-slate-400 text-sm mb-6 leading-relaxed" 
+                        data-es="Aplicación full-stack para gestión de inventario vehicular con autenticación y sistema de favoritos. Construida con Node.js, Express y PostgreSQL bajo arquitectura MVC, con renderizado dinámico en EJS y despliegue en Render."
+                        data-en="Full-stack vehicle inventory system with authentication and favorites functionality. Developed with Node.js, Express, and PostgreSQL using MVC architecture, dynamic EJS rendering, and deployed on Render.">
+                            A high-performance financial analytics dashboard with real-time data visualization and
+                            portfolio management features.
+                        </p>
+                        <a href="https://newrepo-b03w.onrender.com" target="_blank"
+                            class="w-full bg-primary/10 hover:bg-primary text-primary hover:text-white py-3 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <span data-es="Ver Proyecto" data-en="View Project">Ver Proyecto</span>
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project Card 2 (clue notes)-->
+                <div
+                    class="bg-card-dark rounded-2xl overflow-hidden hover:bg-card-hover border border-white/5 transition-all group">
+
+                    <div class="aspect-video relative overflow-hidden">
+                        <img alt="Clue Notes App"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                            src="images/cluedo-pic.png" />
+                    </div>
+
+                    <div class="p-6">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">React</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">JavaScript</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">DOM</span>
+                        </div>
+
+                        <h3 class="text-xl font-bold mb-2 text-white">Clue Notes</h3>
+
+                        <p class="text-slate-400 text-sm mb-6 leading-relaxed" id="clue-desc"
+                            data-es="Aplicación web de apoyo para la toma de decisiones en el juego Clue. Desarrollada en React con gestión dinámica de estados y una interfaz intuitiva para el seguimiento estructurado de pistas."
+                            data-en="Decision-support web application for the game Clue. Built with React, featuring dynamic state management and an intuitive interface for structured clue tracking.">
+
+                            Aplicación web desarrollada en React...
+                        </p>
+
+                        <a href="https://clue-notes-phi.vercel.app/" target="_blank"
+                            class="w-full bg-primary/10 hover:bg-primary text-primary hover:text-white py-3 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <span data-es="Ver Proyecto" data-en="View Project">Ver Proyecto</span>
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project Card 3 (portafolio) -->
+                <!-- Project Card 3 -->
+                <div
+                    class="bg-card-dark rounded-2xl overflow-hidden hover:bg-card-hover border border-white/5 transition-all group">
+
+                    <div class="aspect-video relative overflow-hidden">
+                        <img alt="Portfolio"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                            src="images/porta-blur.png" />
+                    </div>
+
+                    <div class="p-6">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">React</span>
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-primary">Tailwind
+                                CSS</span>
+                        </div>
+
+                        <h3 class="text-xl font-bold mb-2 text-white" data-es="Portafolio Anterior"
+                            data-en="Previous Portfolio">
+                            Portafolio Anterior
+                        </h3>
+
+                        <p class="text-slate-400 text-sm mb-6 leading-relaxed" id="portfolio-desc"
+                            data-es="Landing personal con enfoque en diseño minimalista y estructura responsive. Construido en React y Tailwind CSS, priorizando claridad visual y experiencia de usuario limpia."
+                            data-en="Personal landing page focused on minimalist design and responsive structure. Built with React and Tailwind CSS, prioritizing visual clarity and a clean user experience.">
+
+                            Primera versión de mi portafolio profesional...
+                        </p>
+
+                        <a href="https://portafolio-avp.vercel.app/" target="_blank"
+                            class="w-full bg-primary/10 hover:bg-primary text-primary hover:text-white py-3 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <span data-es="Ver Proyecto" data-en="View Project">Ver Proyecto</span>
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-24 relative overflow-hidden" id="contact">
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-white" id="contact-title" data-es="Trabajemos Juntos"
+                    data-en="Let’s Work Together">
+                    Trabajemos Juntos
+                </h2>
+
+                <p class="text-slate-500 max-w-lg mx-auto" id="contact-text"
+                    data-es="Estoy abierto a oportunidades como Frontend Developer o Full Stack Junior. Si buscas talento con enfoque en diseño y experiencia de usuario, conversemos."
+                    data-en="I’m open to opportunities as a Frontend Developer or Junior Full Stack Developer. If you're looking for design-driven technical talent, let’s talk.">
+
+                    Estoy abierto a oportunidades...
+                </p>
+            </div>
+
+            <div class="bg-background-dark border border-white/5 rounded-3xl p-8 md:p-12 shadow-2xl">
+                <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-slate-500 ml-1"
+                            data-es="Tu Nombre" data-en="Your Name">
+                            Tu Nombre
+                        </label>
+                        <input
+                            class="w-full bg-slate-900 border-white/10 rounded-xl px-4 py-4 text-white focus:border-primary focus:ring-primary transition-all"
+                            placeholder="John Doe" type="text" />
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-slate-500 ml-1"
+                            data-es="Correo Electrónico" data-en="Email Address">
+                            Correo Electrónico
+                        </label>
+                        <input
+                            class="w-full bg-slate-900 border-white/10 rounded-xl px-4 py-4 text-white focus:border-primary focus:ring-primary transition-all"
+                            placeholder="john@example.com" type="email" />
+                    </div>
+
+                    <div class="md:col-span-2 space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-slate-500 ml-1" data-es="Mensaje"
+                            data-en="Message">
+                            Mensaje
+                        </label>
+                        <textarea
+                            class="w-full bg-slate-900 border-white/10 rounded-xl px-4 py-4 text-white focus:border-primary focus:ring-primary transition-all"
+                            placeholder="Tell me about your project..." rows="5"></textarea>
+                    </div>
+
+                    <div class="md:col-span-2 pt-4">
+                        <button
+                            class="w-full bg-primary hover:bg-primary/90 text-white py-4 rounded-xl font-bold transition-all shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+                            <span data-es="Enviar Mensaje" data-en="Send Message" id="send-message">
+                                Enviar Mensaje
+                            </span>
+                            <span class="material-symbols-outlined">send</span>
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col items-center md:items-start">
+                <div class="text-2xl font-bold tracking-tighter text-white mb-2">Anthony Vela</div>
+                <p class="text-slate-500 text-sm">
+                    © <span id="year"></span>. All rights reserved.
+                </p>
+            </div>
+            <div class="flex gap-6">
+
+                <!-- GitHub -->
+                <a href="https://github.com/TU_USUARIO" target="_blank" aria-label="GitHub"
+                    class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                        <path
+                            d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.56v-2.02c-3.2.7-3.88-1.54-3.88-1.54-.53-1.35-1.29-1.71-1.29-1.71-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.39.97.11-.75.41-1.27.74-1.56-2.55-.29-5.23-1.27-5.23-5.65 0-1.25.45-2.27 1.2-3.07-.12-.29-.52-1.45.11-3.02 0 0 .97-.31 3.17 1.17a11 11 0 012.89-.39c.98 0 1.97.13 2.89.39 2.2-1.48 3.17-1.17 3.17-1.17.63 1.57.23 2.73.11 3.02.75.8 1.2 1.82 1.2 3.07 0 4.39-2.69 5.35-5.25 5.64.42.36.79 1.08.79 2.18v3.23c0 .31.21.67.79.56A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
+                    </svg>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/anthony-vela-853573280/" target="_blank" aria-label="LinkedIn"
+                    class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                        <path
+                            d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.44-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.66-1.85 3.41-1.85 3.65 0 4.32 2.4 4.32 5.52v6.22zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.11 20.45H3.56V9h3.55v11.45z" />
+                    </svg>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:andros.vela06@gmail.com" aria-label="Email"
+                    class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                        <path d="M2 4h20v16H2V4zm10 7L4 6v12h16V6l-8 5z" />
+                    </svg>
+                </a>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
